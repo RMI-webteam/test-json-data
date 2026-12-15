@@ -457,7 +457,11 @@
           {
             "pid": "41",
             "pname": "ROVIO"
-          }
+          },
+          {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
         ]
       },
       {
@@ -476,8 +480,8 @@
             "pname": "EdVisor"
           },
           {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },     
@@ -497,8 +501,8 @@
             "pname": "JAGUAR"
           },
           {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },
@@ -516,6 +520,10 @@
           {
             "pid": "41",
             "pname": "ROVIO"
+          },
+          {
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },
@@ -535,8 +543,8 @@
             "pname": "JAGUAR"
           },
           {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },
@@ -556,8 +564,8 @@
             "pname": "EdVisor"
           },
           {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },
@@ -577,8 +585,8 @@
             "pname": "AURA"
           },
           {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },
@@ -598,8 +606,8 @@
             "pname": "SLITHER"
           },
           {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
       },
@@ -624,8 +632,8 @@
                 "pname": "Jaguar (Quadruped)"
             },
             {
-            "pid": "41",
-            "pname": "ROVIO"
+            "pid": "43",
+            "pname":"AUV"
           }
         ]
      },
@@ -646,9 +654,9 @@
             "pname": "SLITHER"
           },
           {
-            "pid": "39",
-            "pname": "AURA"
-          }
+          "pid": "44",
+          "pname":"UAV"
+        }
         ]
       },
       
@@ -703,7 +711,11 @@
           {
             "pid": "39",
             "pname": "AURA"
-          }
+          },
+          {
+          "pid": "44",
+          "pname":"UAV"
+        }
         ]
       },
       
@@ -1540,9 +1552,9 @@
         "email": "rupika2184@gmail.com",
         "projects": [
             {
-                "pid": "",
-                    "pname": "Drone"
-                }
+          "pid": "44",
+          "pname":"UAV"
+        } 
             ]
       },
       {
@@ -4257,7 +4269,11 @@
         { "id": "212", "name": "Michelle Mariya Payammal" },
         { "id": "216", "name": "Rahul V" },
         { "id": "219", "name": "Taufika" },
-        { "id": "221", "name": "Trisha Matai" }
+        { "id": "221", "name": "Trisha Matai" },
+        { "id": "232", "name": "R.Akshaya"},
+        { "id":"227", "name":"M Vipin"},
+        { "id":"233", "name":"Raksan KC"},
+        { "id": "229", "name":"Mallapuram Vishwanad"}
         
       ],
       "cardCoverImage": "https://github.com/RMI-webteam/test-json-data/blob/master/assets/images/barnes_photo.png?raw=true",
@@ -4311,10 +4327,16 @@
         "SolidWorks"
       ],
       "developers": [
+        { "id": "198", "name": "Sreenivas S" },
+        { "id":"191", "name":"C Girish"},
         { "id": "204", "name": "Aadhith Dharmaraj" },
         { "id": "207", "name": "Dhruv Gupta" },
         { "id": "239", "name": "Kamali Ramesh" },
-        { "id": "220", "name": "Thivya J" }
+        { "id": "220", "name": "Thivya J" },
+        { "id": "230", "name": "Pooja Lakshmi"},
+        { "id": "228", "name": "Malavika Manoj"},
+        { "id": "223", "name": "Biswanath Mishra"},
+        { "id": "234", "name": "Shantanu Saxena"}
         
       ],
       "cardCoverImage": "https://github.com/RMI-webteam/test-json-data/blob/master/assets/images/uavpic.png?raw=true",
@@ -4369,10 +4391,21 @@
         "ANSYS"
       ],
       "developers": [
+        { "id": "194", "name":"Krithyaa Vijayanand"},
+          { "id":"201", "name":"Yaghisvar R"},
+          { "id":"199", "name":"Srijan Prasanna"},
+          { "id":"200", "name":"Vignesh S S"},
+          { "id":"195", "name": "Kuhan Anandh K J"},
+          { "id":"190", "name":"Arjun V"},
+          { "id":"203", "name":"Aditya Ganta"},
         { "id": "211", "name": "Kishore V" },
         { "id": "213", "name": "Mohamed Kazim A M" },
         { "id": "214", "name": "Nandgovind Anil" },
-        { "id": "218", "name": "Sree Vidya M" }
+        { "id": "218", "name": "Sree Vidya M" },
+        { "id":"236", "name": "Sri Harsha Kovvuri"},
+        { "id":"226", "name":"Kishorekumar Sethuraman Ganeshkumar"},
+        { "id":"225", "name":"Kerena Staicy Selvaraj"},
+        { "id":"237", "name":"Srikar Sai Duddu"}
         
       ],
       "cardCoverImage": "https://github.com/RMI-webteam/test-json-data/blob/master/assets/images/auv_photo.png?raw=true",
@@ -4488,6 +4521,7 @@
           { "id": "193", "name": "K S V Sreedath" },
           { "id": "196", "name": "M Saiprakash" },
           { "id": "197", "name": "Nimesh Timothy" }
+          
         ],
         "cardCoverImage": "https://rmi-web-images.s3.ap-south-1.amazonaws.com/ROVIO2.webp",
         "backgroundImage": "https://rmi-web-images.s3.ap-south-1.amazonaws.com/ROVIO0.webp",
@@ -4604,6 +4638,7 @@
           { "id": "188", "name": "Umesh" },
           { "id": "195", "name": "Kuhan Anandh K J" },
           { "id": "198", "name": "Sreenivas S" }
+
         ],
         "cardCoverImage": "https://rmi-web-images.s3.ap-south-1.amazonaws.com/swarm1.webp",
         "backgroundImage": "https://rmi-web-images.s3.ap-south-1.amazonaws.com/swarm0.webp",
