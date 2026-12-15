@@ -153,11 +153,11 @@
         "email": "kingadi005@gmail.com",
         "projects": [
             {
-                "pid": "",
+                "pid": "42",
                 "pname": "Jaguar (Quadruped)"
             },
             {
-                "pid": "",
+                "pid": "34",
                 "pname": "ROV"
             }
         ]
@@ -252,7 +252,12 @@
       "github": "https://github.com/1e3181",
       "linkedIn": "https://www.linkedin.com/in/aadhith-dharmaraj-24748b332/",
       "email": "aadhith.dharmaraj@gmail.com",
-      "projects": []
+      "projects": [
+        {
+          "pid": "43",
+          "pname":"UAV"
+        }
+      ]
       },
       {
               "batchTag": "2028",
@@ -300,7 +305,12 @@
               "github": "https://github.com/111124043",
               "linkedIn": "https://www.linkedin.com/in/dhruv-gupta-55a6a2345?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
               "email": "dhruvguptaoct543@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"43",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -726,22 +736,6 @@
               "github": "https://github.com/Shan-boop-cmd",
               "linkedIn": "https://www.linkedin.com/in/shantanu-saxena-4931b0370",
               "email": "shantanusaxena606@gmail.com",
-              "projects": []
-          },
-          {
-              "batchTag": "2029",
-              "id": "235",
-              "name": "Sree Hari ",
-              "imageLink": "https://github.com/RMI-webteam/test-json-data/blob/master/assets/images/235_Sree_Hari.webp?raw=true",
-              "position": "Member",
-              "domains": [
-                  "Mechanics",
-                  "Electronics ",
-                  "Control systems"
-              ],
-              "github": "https://github.com/sreehari19507",
-              "linkedIn": "https://www.linkedin.com/in/sreehari19507/",
-              "email": "sreehari19507@gmail.com",
               "projects": []
           },
           {
