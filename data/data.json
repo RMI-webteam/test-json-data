@@ -474,6 +474,10 @@
           {
             "pid": "40",
             "pname": "EdVisor"
+          },
+          {
+            "pid": "41",
+            "pname": "ROVIO"
           }
         ]
       },     
@@ -491,6 +495,10 @@
           {
             "pid": "42",
             "pname": "JAGUAR"
+          },
+          {
+            "pid": "41",
+            "pname": "ROVIO"
           }
         ]
       },
@@ -525,7 +533,11 @@
           {
             "pid": "42",
             "pname": "JAGUAR"
-          } 
+          },
+          {
+            "pid": "41",
+            "pname": "ROVIO"
+          }
         ]
       },
       {
@@ -542,6 +554,10 @@
           {
             "pid": "40",
             "pname": "EdVisor"
+          },
+          {
+            "pid": "41",
+            "pname": "ROVIO"
           }
         ]
       },
@@ -559,6 +575,10 @@
           {
             "pid": "39",
             "pname": "AURA"
+          },
+          {
+            "pid": "41",
+            "pname": "ROVIO"
           }
         ]
       },
@@ -576,6 +596,10 @@
           {
             "pid": "38",
             "pname": "SLITHER"
+          },
+          {
+            "pid": "41",
+            "pname": "ROVIO"
           }
         ]
       },
@@ -596,13 +620,13 @@
         "email": "kingadi005@gmail.com",
         "projects": [
             {
-                "pid": "",
+                "pid": "42",
                 "pname": "Jaguar (Quadruped)"
             },
             {
-                "pid": "",
-                "pname": "ROV"
-            }
+            "pid": "41",
+            "pname": "ROVIO"
+          }
         ]
      },
 
@@ -620,6 +644,10 @@
           {
             "pid": "38",
             "pname": "SLITHER"
+          },
+          {
+            "pid": "39",
+            "pname": "AURA"
           }
         ]
       },
@@ -695,7 +723,12 @@
       "github": "https://github.com/1e3181",
       "linkedIn": "https://www.linkedin.com/in/aadhith-dharmaraj-24748b332/",
       "email": "aadhith.dharmaraj@gmail.com",
-      "projects": []
+      "projects": [
+        {
+          "pid": "44",
+          "pname":"UAV"
+        }
+      ]
       },
       {
               "batchTag": "2028",
@@ -743,7 +776,12 @@
               "github": "https://github.com/111124043",
               "linkedIn": "https://www.linkedin.com/in/dhruv-gupta-55a6a2345?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
               "email": "dhruvguptaoct543@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -773,7 +811,12 @@
               "github": "github.com/Kamr1705",
               "linkedIn": "https://www.linkedin.com/in/kamali-ramesh-44b502326",
               "email": "kamalir2006@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -805,7 +848,12 @@
               "github": "https://github.com/Kishore7339",
               "linkedIn": "http://www.linkedin.com/in/v-kishore-b55601332",
               "email": "v.kishore82700@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -821,7 +869,12 @@
               "github": "https://github.com/Melle2006",
               "linkedIn": "https://www.linkedin.com/in/michelle-mariya-600580346?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
               "email": "michja1210@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -837,7 +890,12 @@
               "github": "nan",
               "linkedIn": "https://www.linkedin.com/in/am-mohamed-kazim-575a22333/",
               "email": "mohammedkazim1606@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -854,7 +912,12 @@
               "github": "nan",
               "linkedIn": "nan",
               "email": "nandgovindanil@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -887,7 +950,12 @@
               "github": "nan",
               "linkedIn": "nan",
               "email": "rahulvijay4320@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -919,7 +987,12 @@
               "github": "nan",
               "linkedIn": "https://www.linkedin.com/in/sree-vidya-m-5a7656359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
               "email": "sreevidya.nitt@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -935,7 +1008,12 @@
               "github": "https://github.com/Taufika24",
               "linkedIn": "https://www.linkedin.com/in/taufika-j-277073317",
               "email": "jtaufika243@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -953,7 +1031,12 @@
               "github": "https://github.com/Thivya13",
               "linkedIn": "https://www.linkedin.com/in/thivya-j-18bb16316?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
               "email": "thivyajanakar@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2028",
@@ -969,7 +1052,12 @@
               "github": "https://github.com/Trisha13dotcom",
               "linkedIn": "https://www.linkedin.com/in/trisha-matai-43a75029b/",
               "email": "trishamatai1308@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1000,7 +1088,12 @@
               "github": "https://github.com/biswanathmishra036-crypto",
               "linkedIn": "https://www.linkedin.com/in/biswanath-mishra-a3377036b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
               "email": "biswanathmishra036@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1034,7 +1127,12 @@
               "github": "https://github.com/kerenastaicy",
               "linkedIn": "https://www.linkedin.com/in/kerena-staicy-s?utm_source=share_via&utm_content=profile&utm_medium=member_android",
               "email": "kerenastaicy@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1050,7 +1148,12 @@
               "github": "https://github.com/Kxxxxxxk",
               "linkedIn": "www.linkedin.com/in/kishorekumar-s-g-b6107665",
               "email": "kforkishorekumar@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1066,7 +1169,12 @@
               "github": "https://github.com/vipin162",
               "linkedIn": "https://www.linkedin.com/in/vipin-m-294a463a0 ",
               "email": "vipinvinod1301@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
            {
               "batchTag": "2029",
@@ -1081,7 +1189,12 @@
               "github": "https://github.com/malavikamanoj2007-web",
               "linkedIn": "https://www.linkedin.com/in/malavika-manoj-882476367?utm_source=share_via&utm_content=profile&utm_medium=member_android",
               "email": "malavika.manoj2007@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1096,7 +1209,12 @@
               "github": "https://github.com/RockyRo2841x",
               "linkedIn": "https://www.linkedin.com/in/mallapuram-vishwanad-60467b281?utm_source=share_via&utm_content=profile&utm_medium=member_android",
               "email": "mvishwanad@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           
           
@@ -1112,7 +1230,12 @@
               "github": "https://github.com/poojalakshmi2",
               "linkedIn": "www.linkedin.com/in/pooja-lakshmi-5364a3416",
               "email": "poojalakshmi234@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
          {
               "batchTag": "2029",
@@ -1140,7 +1263,12 @@
               "github": "https://github.com/Akshayaya",
               "linkedIn": "https://www.linkedin.com/in/akshaya-rengarajan-751b56375?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
               "email": "akshaya3158@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1154,7 +1282,12 @@
               "github": "https://github.com/Oshachota-exe",
               "linkedIn": "https://www.linkedin.com/in/raksan-kasinathan-chitra?utm_source=share_via&utm_content=profile&utm_medium=member_android",
               "email": "raksan.work@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"45",
+                  "pname":"BARNES"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1169,7 +1302,12 @@
               "github": "https://github.com/Shan-boop-cmd",
               "linkedIn": "https://www.linkedin.com/in/shantanu-saxena-4931b0370",
               "email": "shantanusaxena606@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid":"44",
+                  "pname" : "UAV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1184,7 +1322,12 @@
               "github": "https://github.com/Harsha-K12",
               "linkedIn": "https://www.linkedin.com/in/sri-harsha-kovvuri-41763239b",
               "email": "sriharshakovvuri08@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
@@ -1198,7 +1341,12 @@
               "github": "github.com/SpacianSPIFF",
               "linkedIn": "linkedin.com/in/srikarduddu",
               "email": "srikarduddu@gmail.com",
-              "projects": []
+              "projects": [
+                {
+                  "pid": "43",
+                  "pname":"AUV"
+                }
+              ]
           },
           {
               "batchTag": "2029",
